@@ -1,0 +1,58 @@
+{
+    "codebook_model": {
+        "acc": {
+            "ori": 100.0,
+            "codebook": 100.0,
+            "best": -100.0
+        },
+        "total": {
+            "flops": 1349255428,
+            "params": 269314
+        },
+        "head": {
+            "flops": 514064384,
+            "params": 14480
+        }
+    },
+    "unmodified_model": {
+        "acc": 19.565217391304348,
+        "total": {
+            "flops": 851968130,
+            "params": 269202
+        },
+        "head": {
+            "flops": 434372608,
+            "params": 14480
+        }
+    },
+    "comm": {
+        "ori": 16,
+        "comp": 7,
+        "efficiency": 228.57142857142856,
+        "baseline_bits": 4.0,
+        "codebook_bits": 2.807354922057604
+    },
+    "dataset": {
+        "name": "railway_thermal",
+        "evaluation_split": "test",
+        "class_names": [
+            "defect",
+            "no defect"
+        ],
+        "counts": {
+            "train": 927,
+            "val": 87,
+            "test": 46
+        }
+    },
+    "latency": {
+        "codebook": {
+            "per_batch_ms": 327.6204830035567,
+            "per_sample_ms": 7.122184413120798
+        },
+        "unmodified": {
+            "per_batch_ms": 192.5249039195478,
+            "per_sample_ms": 4.1853239982510395
+        }
+    }
+}

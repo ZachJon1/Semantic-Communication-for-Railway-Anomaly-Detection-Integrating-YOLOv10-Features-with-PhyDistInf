@@ -1,0 +1,9 @@
+{
+  "dataset": "combined",
+  "weights": "/home/zak/docker_shared/phyDNN_extended/yolov10_multi/runs_v10/baseline/combined__baseline__20251112_085632/weights/best.pt",
+  "split": "test",
+  "sample_count": 80,
+  "accuracy": 0.95,
+  "payload_bits_per_sample": 229563.9,
+  "latency_ms_per_sample": 24.382109398720786
+}

@@ -1,0 +1,11 @@
+{
+  "dataset": "optical",
+  "split": "test",
+  "weights": "/home/zak/docker_shared/phyDNN_extended/yolov10_multi/runs_v10/baseline/optical__baseline__20251112_063737/weights/best.pt",
+  "layer_index": 10,
+  "pool": "mean",
+  "feature_dim": 640,
+  "imgsz": 640,
+  "batch": 32,
+  "sample_count": 34
+}

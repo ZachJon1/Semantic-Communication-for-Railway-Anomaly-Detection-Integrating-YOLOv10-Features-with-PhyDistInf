@@ -1,0 +1,21 @@
+/doc/
+/sources/
+
+# Python caches
+__pycache__/
+*.pyc
+
+# Virtual environments
+.venv/
+*/.venv/
+yolov10_multi/.venv_yolo/
+
+# Training run artifacts
+yolov10_multi/runs/
+yolov10_multi/runs_v10/
+
+# Model checkpoints and weights
+*.pt
+*.pth
+*.ckpt
+yolov10_multi/weights/

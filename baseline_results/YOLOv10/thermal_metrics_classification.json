@@ -1,0 +1,9 @@
+{
+  "dataset": "thermal",
+  "weights": "/home/zak/docker_shared/phyDNN_extended/yolov10_multi/runs_v10/baseline/thermal__baseline__20251112_073241/weights/best.pt",
+  "split": "test",
+  "sample_count": 46,
+  "accuracy": 0.9782608695652174,
+  "payload_bits_per_sample": 100712.17391304347,
+  "latency_ms_per_sample": 32.867570174857974
+}

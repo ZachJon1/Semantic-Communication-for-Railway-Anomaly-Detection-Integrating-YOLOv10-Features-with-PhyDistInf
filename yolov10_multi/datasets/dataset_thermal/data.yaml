@@ -1,0 +1,5 @@
+train: /home/zak/docker_shared/anomaly_paper/yolov10_multi/datasets/dataset_thermal/train/images
+val:   /home/zak/docker_shared/anomaly_paper/yolov10_multi/datasets/dataset_thermal/valid/images
+test:  /home/zak/docker_shared/anomaly_paper/yolov10_multi/datasets/dataset_thermal/test/images
+nc: 2
+names: [defect, "no defect"]

@@ -1,0 +1,55 @@
+{
+    "codebook_model": {
+        "acc": {
+            "ori": 94.11764705882352,
+            "codebook": 50.0,
+            "best": 67.16417910447761
+        },
+        "total": {
+            "flops": 395780,
+            "params": 234498
+        },
+        "head": {
+            "flops": 262656,
+            "params": 164096
+        }
+    },
+    "unmodified_model": {
+        "acc": 38.23529411764706,
+        "total": {
+            "flops": 296450,
+            "params": 230402
+        },
+        "head": {
+            "flops": 229888,
+            "params": 164096
+        }
+    },
+    "comm": {
+        "ori": 32,
+        "comp": 16,
+        "efficiency": 200.0,
+        "baseline_bits": 5.0,
+        "codebook_bits": 4.0
+    },
+    "dataset": {
+        "name": "yolo_features_optical",
+        "evaluation_split": "test",
+        "sample_counts": {
+            "train": 711,
+            "val": 67,
+            "test": 34
+        },
+        "feature_dim": 640
+    },
+    "latency": {
+        "codebook": {
+            "per_batch_ms": 1.3053598813712597,
+            "per_sample_ms": 0.03839293768738999
+        },
+        "unmodified": {
+            "per_batch_ms": 0.515559921041131,
+            "per_sample_ms": 0.015163527089445029
+        }
+    }
+}

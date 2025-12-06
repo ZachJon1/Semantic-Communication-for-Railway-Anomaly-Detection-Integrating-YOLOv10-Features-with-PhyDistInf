@@ -1,0 +1,9 @@
+{
+  "dataset": "optical",
+  "weights": "/home/zak/docker_shared/phyDNN_extended/yolov10_multi/runs_v10/baseline/optical__baseline__20251112_063737/weights/best.pt",
+  "split": "test",
+  "sample_count": 34,
+  "accuracy": 0.9705882352941176,
+  "payload_bits_per_sample": 375123.76470588235,
+  "latency_ms_per_sample": 42.5146921633688
+}

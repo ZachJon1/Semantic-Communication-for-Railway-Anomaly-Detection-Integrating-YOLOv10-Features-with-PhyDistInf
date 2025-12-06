@@ -1,0 +1,3 @@
+[submodule "PhyDistInf"]
+	path = PhyDistInf
+	url = https://github.com/ZachJon1/Semantic-Communication-for-Railway-Anomaly-Detection-Integrating-YOLOv10-Features-with-PhyDistInf.git

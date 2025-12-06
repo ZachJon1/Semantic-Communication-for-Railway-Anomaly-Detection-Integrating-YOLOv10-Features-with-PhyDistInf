@@ -1,0 +1,13 @@
+dataset,delta_dim,accuracy,payload_bits,latency_ms,measures_path
+optical,8,64.70588235294117,4.0,0.06962981869411819,baseline_results/PhyDistInf/yolo_features_optical_embed8_measures.json
+optical,16,58.82352941176471,4.0,0.061638735453872114,baseline_results/PhyDistInf/yolo_features_optical_embed16_measures.json
+optical,32,58.82352941176471,4.0,0.03161249846658286,baseline_results/PhyDistInf/yolo_features_optical_embed32_measures.json
+optical,64,58.82352941176471,4.0,0.03754758440396365,baseline_results/PhyDistInf/yolo_features_optical_embed64_measures.json
+thermal,8,80.43478260869566,4.0,0.025346480390947796,baseline_results/PhyDistInf/yolo_features_thermal_embed8_measures.json
+thermal,16,80.43478260869566,4.0,0.028415780473986397,baseline_results/PhyDistInf/yolo_features_thermal_embed16_measures.json
+thermal,32,54.347826086956516,4.0,0.02811130885358738,baseline_results/PhyDistInf/yolo_features_thermal_embed32_measures.json
+thermal,64,69.56521739130434,4.0,0.02574854348178791,baseline_results/PhyDistInf/yolo_features_thermal_embed64_measures.json
+combined,8,71.25,4.0,0.018265863764099777,baseline_results/PhyDistInf/yolo_features_combined_embed8_measures.json
+combined,16,62.5,4.0,0.014191237278282642,baseline_results/PhyDistInf/yolo_features_combined_embed16_measures.json
+combined,32,73.75,4.0,0.015699112555012107,baseline_results/PhyDistInf/yolo_features_combined_embed32_measures.json
+combined,64,66.25,4.0,0.030928835622034967,baseline_results/PhyDistInf/yolo_features_combined_embed64_measures.json

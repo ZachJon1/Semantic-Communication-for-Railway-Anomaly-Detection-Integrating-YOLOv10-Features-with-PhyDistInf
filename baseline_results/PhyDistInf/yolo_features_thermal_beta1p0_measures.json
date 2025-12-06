@@ -1,0 +1,55 @@
+{
+    "codebook_model": {
+        "acc": {
+            "ori": 80.43478260869566,
+            "codebook": 76.08695652173914,
+            "best": 67.81609195402298
+        },
+        "total": {
+            "flops": 395780,
+            "params": 232450
+        },
+        "head": {
+            "flops": 262656,
+            "params": 164096
+        }
+    },
+    "unmodified_model": {
+        "acc": 78.26086956521739,
+        "total": {
+            "flops": 296450,
+            "params": 230402
+        },
+        "head": {
+            "flops": 229888,
+            "params": 164096
+        }
+    },
+    "comm": {
+        "ori": 16,
+        "comp": 8,
+        "efficiency": 200.0,
+        "baseline_bits": 4.0,
+        "codebook_bits": 3.0
+    },
+    "dataset": {
+        "name": "yolo_features_thermal",
+        "evaluation_split": "test",
+        "sample_counts": {
+            "train": 927,
+            "val": 87,
+            "test": 46
+        },
+        "feature_dim": 640
+    },
+    "latency": {
+        "codebook": {
+            "per_batch_ms": 1.2500451412051916,
+            "per_sample_ms": 0.027174894374025902
+        },
+        "unmodified": {
+            "per_batch_ms": 0.5021949764341116,
+            "per_sample_ms": 0.01091728209639373
+        }
+    }
+}

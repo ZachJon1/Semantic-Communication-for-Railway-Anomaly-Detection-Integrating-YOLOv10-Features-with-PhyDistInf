@@ -1,0 +1,5 @@
+train: /home/zak/docker_shared/anomaly_paper/yolov10_multi/datasets/dataset_optical/train/images
+val:   /home/zak/docker_shared/anomaly_paper/yolov10_multi/datasets/dataset_optical/valid/images
+test:  /home/zak/docker_shared/anomaly_paper/yolov10_multi/datasets/dataset_optical/test/images
+nc: 2
+names: [defect, "no defect"]

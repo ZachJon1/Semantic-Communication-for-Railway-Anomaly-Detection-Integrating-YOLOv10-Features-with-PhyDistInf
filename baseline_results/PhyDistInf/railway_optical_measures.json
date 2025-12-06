@@ -1,0 +1,58 @@
+{
+    "codebook_model": {
+        "acc": {
+            "ori": 100.0,
+            "codebook": 100.0,
+            "best": -100.0
+        },
+        "total": {
+            "flops": 1349255428,
+            "params": 269314
+        },
+        "head": {
+            "flops": 514064384,
+            "params": 14480
+        }
+    },
+    "unmodified_model": {
+        "acc": 61.76470588235294,
+        "total": {
+            "flops": 851968130,
+            "params": 269202
+        },
+        "head": {
+            "flops": 434372608,
+            "params": 14480
+        }
+    },
+    "comm": {
+        "ori": 16,
+        "comp": 7,
+        "efficiency": 228.57142857142856,
+        "baseline_bits": 4.0,
+        "codebook_bits": 2.807354922057604
+    },
+    "dataset": {
+        "name": "railway_optical",
+        "evaluation_split": "test",
+        "class_names": [
+            "defect",
+            "no defect"
+        ],
+        "counts": {
+            "train": 711,
+            "val": 67,
+            "test": 34
+        }
+    },
+    "latency": {
+        "codebook": {
+            "per_batch_ms": 1478.8744130637497,
+            "per_sample_ms": 43.49630626658087
+        },
+        "unmodified": {
+            "per_batch_ms": 1463.2518000435084,
+            "per_sample_ms": 43.036817648338484
+        }
+    }
+}

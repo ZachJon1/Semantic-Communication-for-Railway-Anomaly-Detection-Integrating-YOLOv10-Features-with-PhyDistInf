@@ -1,0 +1,58 @@
+{
+    "codebook_model": {
+        "acc": {
+            "ori": 90.0,
+            "codebook": 91.25,
+            "best": 88.31168831168831
+        },
+        "total": {
+            "flops": 1349255428,
+            "params": 269314
+        },
+        "head": {
+            "flops": 514064384,
+            "params": 14480
+        }
+    },
+    "unmodified_model": {
+        "acc": 37.5,
+        "total": {
+            "flops": 851968130,
+            "params": 269202
+        },
+        "head": {
+            "flops": 434372608,
+            "params": 14480
+        }
+    },
+    "comm": {
+        "ori": 16,
+        "comp": 7,
+        "efficiency": 228.57142857142856,
+        "baseline_bits": 4.0,
+        "codebook_bits": 2.807354922057604
+    },
+    "dataset": {
+        "name": "railway_combined",
+        "evaluation_split": "test",
+        "class_names": [
+            "defect",
+            "no defect"
+        ],
+        "counts": {
+            "train": 1638,
+            "val": 154,
+            "test": 80
+        }
+    },
+    "latency": {
+        "codebook": {
+            "per_batch_ms": 274.41518008708954,
+            "per_sample_ms": 6.8603795021772385
+        },
+        "unmodified": {
+            "per_batch_ms": 159.814847051166,
+            "per_sample_ms": 3.9953711762791504
+        }
+    }
+}

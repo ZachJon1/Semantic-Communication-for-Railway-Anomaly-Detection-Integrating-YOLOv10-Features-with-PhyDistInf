@@ -1,0 +1,10 @@
+dataset,modulation,psnr_db,accuracy,payload_bits,latency_ms,measures_path
+optical,PSK,12,73.52941176470588,4.0,0.07292294107815799,baseline_results/PhyDistInf/yolo_features_optical_measures.json
+optical,QAM,12,55.88235294117647,4.0,0.05774929270367412,baseline_results/PhyDistInf/yolo_features_optical_qam_measures.json
+optical,QAM,20,67.64705882352942,4.0,0.055195263806073105,baseline_results/PhyDistInf/yolo_features_optical_qam_psnr20_measures.json
+thermal,PSK,12,50.0,4.0,0.05323547647213159,baseline_results/PhyDistInf/yolo_features_thermal_measures.json
+thermal,QAM,12,73.91304347826086,4.0,0.04476667685515207,baseline_results/PhyDistInf/yolo_features_thermal_qam_measures.json
+thermal,QAM,20,76.08695652173914,4.0,0.0385139137506485,baseline_results/PhyDistInf/yolo_features_thermal_qam_psnr20_measures.json
+combined,PSK,12,68.75,4.0,0.037855925620533526,baseline_results/PhyDistInf/yolo_features_combined_measures.json
+combined,QAM,12,73.75,4.0,0.02414417394902557,baseline_results/PhyDistInf/yolo_features_combined_qam_measures.json
+combined,QAM,20,62.5,4.0,0.0164137250976637,baseline_results/PhyDistInf/yolo_features_combined_qam_psnr20_measures.json
